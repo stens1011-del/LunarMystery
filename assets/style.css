@@ -825,3 +825,24 @@ header .navlinks-v3>a:nth-child(8){order:8!important}
  header .navlinks-v3>a{order:initial!important}
  header .navlinks-v3>a:not(.nav-cta){display:flex!important;width:100%!important;min-height:44px!important;font-size:15px!important;color:#fff!important;background:#21182b!important}
 }
+
+
+/* Home header alignment: match the exact centered navigation position used on inner pages */
+body>header,
+body>header.site-header-home{width:100%!important;margin:0!important;left:auto!important;right:auto!important;transform:none!important}
+body>header .wrap.nav,
+body>header.site-header-home .wrap.nav{
+ width:min(1128px,calc(100% - 36px))!important;
+ max-width:1128px!important;
+ margin-left:auto!important;margin-right:auto!important;
+ display:flex!important;align-items:center!important;
+ justify-content:space-between!important;
+}
+@media(max-width:800px){
+ body>header .wrap.nav,
+ body>header.site-header-home .wrap.nav{
+  width:calc(100% - 28px)!important;
+  min-height:68px!important;
+  margin-left:auto!important;margin-right:auto!important;
+ }
+}
