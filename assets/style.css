@@ -597,3 +597,15 @@ header .menu-btn{display:none!important}
  header .menu-btn{width:44px!important;height:44px!important;flex-basis:44px!important}
  .hero h1{font-size:39px!important}
 }
+
+
+/* Desktop homepage: force the same centered composition as mobile */
+@media (min-width:801px){
+ body .hero{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important}
+ body .hero>.wrap{display:flex!important;align-items:center!important;justify-content:center!important;width:min(1120px,calc(100% - 64px))!important;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;min-height:inherit!important}
+ body .hero>.wrap>.hero-content{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;width:100%!important;max-width:900px!important;margin-left:auto!important;margin-right:auto!important;padding:50px 0 70px!important;text-align:center!important;transform:none!important}
+ body .hero .eyebrow,body .hero h1,body .hero .hero-lead,body .hero .hero-actions{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+ body .hero h1{width:100%!important;max-width:900px!important}
+ body .hero .hero-lead{width:min(680px,100%)!important;max-width:680px!important}
+ body .hero .hero-actions{display:flex!important;justify-content:center!important;width:100%!important}
+}
