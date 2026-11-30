@@ -180,9 +180,9 @@ body.light .social-link{color:#493655!important}
 /* Hero copy: lift it above center and keep it readable over the artwork */
 .hero{align-items:start!important}
 .hero-content{
-  padding-top:clamp(54px,8vh,86px)!important;
+  padding-top:14px!important;
   padding-bottom:90px!important;
-  transform:translateY(-8px);
+  transform:translateY(-20px);
   max-width:790px!important;
   isolation:isolate;
 }
@@ -230,7 +230,7 @@ body.light .social-link{color:#493655!important}
 }
 .hero-actions{filter:drop-shadow(0 5px 14px rgba(0,0,0,.5))}
 @media(max-width:800px){
- .hero-content{padding-top:48px!important;padding-bottom:72px!important;transform:none}
+ .hero-content{padding-top:18px!important;padding-bottom:72px!important;transform:translateY(-10px)}
  .hero-content:before{left:-12px;top:18px;bottom:32px;width:calc(100vw - 18px);border-radius:18px;background:linear-gradient(90deg,rgba(8,5,14,.78),rgba(8,5,14,.48) 84%,rgba(8,5,14,.12))}
  .hero h1{font-size:clamp(43px,12vw,68px);line-height:1.02}
  .hero-lead{margin-left:-10px;padding:10px 12px;font-size:16px}
