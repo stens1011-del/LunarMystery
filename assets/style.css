@@ -162,3 +162,16 @@ body.light .social-link{color:#493655!important}
  html[data-theme="light"] .navlinks,body.light .navlinks{background:rgba(250,246,255,.98)!important}
  .hero{background-size:cover!important;background-position:center center!important}
 }
+
+
+/* Remove synthetic moon overlay that washes out the real background */
+.hero .moon-orb{display:none!important;opacity:0!important;visibility:hidden!important}
+.hero:before,.hero .stars{display:none!important;opacity:0!important;visibility:hidden!important}
+.hero{
+ background-image:url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png")!important;
+ background-color:#0b0811!important;
+ background-position:center center!important;
+ background-size:cover!important;
+ background-repeat:no-repeat!important;
+ filter:none!important;
+}
