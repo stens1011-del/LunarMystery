@@ -27,7 +27,7 @@ header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2)
 .navlinks a:not(.nav-cta):hover,.navlinks a:not(.nav-cta).active{background:rgba(185,126,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(218,170,255,.14)}
 .nav-cta{padding:11px 18px;white-space:nowrap;box-shadow:0 6px 25px rgba(190,105,255,.27)}
 .menu-btn{width:44px;height:42px;font-size:21px;border-radius:13px;background:linear-gradient(145deg,rgba(167,107,255,.22),rgba(241,122,203,.12));border-color:rgba(224,183,255,.32);box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.hero{background-image:linear-gradient(90deg,rgba(8,5,13,.83),rgba(12,7,18,.48) 48%,rgba(9,5,13,.14)),linear-gradient(0deg,#0b0811 0%,rgba(11,8,17,.08) 36%,transparent 68%),url("lunarmystery-bg.webp");background-position:center;background-size:cover;background-repeat:no-repeat}
+.hero{background-image:linear-gradient(90deg,rgba(8,5,13,.83),rgba(12,7,18,.48) 48%,rgba(9,5,13,.14)),linear-gradient(0deg,#0b0811 0%,rgba(11,8,17,.08) 36%,transparent 68%),url("lunarmystery-bg.png");background-position:center;background-size:cover;background-repeat:no-repeat}
 .hero:before{opacity:.22}
 .moon-orb{display:none}
 @media(max-width:1050px){.nav{gap:14px}.navlinks{gap:4px;padding:6px}.navlinks a:not(.nav-cta){padding:8px 7px}}
@@ -39,7 +39,7 @@ header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2)
  background-image:
  linear-gradient(90deg,rgba(8,5,13,.78),rgba(12,7,18,.38) 52%,rgba(9,5,13,.12)),
  linear-gradient(0deg,#0b0811 0%,rgba(11,8,17,.04) 42%,rgba(11,8,17,.04) 100%),
- url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.webp") !important;
+ url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png") !important;
  background-position:center center !important;
  background-size:cover !important;
  background-repeat:no-repeat !important;
@@ -72,7 +72,7 @@ header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2)
  background-image:
  linear-gradient(90deg,rgba(8,5,13,.48),rgba(12,7,18,.20) 50%,rgba(9,5,13,.08)),
  linear-gradient(0deg,rgba(11,8,17,.42),rgba(11,8,17,.02) 40%),
- url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.webp")!important;
+ url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png")!important;
  background-position:center center!important;
  background-size:100% 100%!important;
  background-repeat:no-repeat!important;
