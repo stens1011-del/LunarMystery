@@ -14,3 +14,22 @@ body.light{--bg:#f7f1fb;--panel:rgba(255,255,255,.9);--line:rgba(104,67,133,.2);
 @media(max-width:1050px){.navlinks{gap:11px;font-size:13px}.nav-cta{padding:9px 12px}}
 @media(max-width:800px){.navlinks{display:none;position:absolute;left:16px;right:16px;top:70px;padding:18px;border:1px solid var(--line);border-radius:16px;background:#160f20;box-shadow:0 18px 45px rgba(0,0,0,.4);flex-direction:column;align-items:stretch;gap:9px}.navlinks.open{display:flex}.navlinks a:not(.nav-cta){padding:10px 8px}.nav-cta{text-align:center}.menu-btn{display:block}.moon-orb{right:-90px;top:24%;width:300px;opacity:.34}.hero{min-height:590px}.factions{grid-template-columns:repeat(2,1fr)}.features,.team{grid-template-columns:1fr}.download-grid,.community{grid-template-columns:1fr}}
 @media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.nav{min-height:66px}.brand{letter-spacing:.07em;font-size:14px}.hero-content{padding:76px 0 80px}section{padding:62px 0}.factions{grid-template-columns:1fr}.about,.download-card,.ip-card{padding:22px}.hero-actions .btn{width:100%}.hero h1{font-size:clamp(44px,13vw,68px)}}
+
+/* LunarMystery visual identity refresh */
+header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2);box-shadow:0 12px 38px rgba(0,0,0,.32)}
+.nav{min-height:82px;gap:28px}
+.brand{gap:12px;letter-spacing:.15em;font-size:15px}
+.brand-mark{width:54px;height:54px;border:0;border-radius:50%;background:radial-gradient(circle,#3c2454 0 46%,#120c1b 68%);box-shadow:0 0 0 1px rgba(241,204,125,.65),0 0 25px rgba(212,157,255,.3);overflow:hidden}
+.brand-mark svg{width:100%;height:100%;display:block}
+.navlinks{gap:clamp(7px,1vw,15px);font-size:13px;padding:8px 10px;border:1px solid rgba(221,185,255,.12);border-radius:999px;background:rgba(255,255,255,.035);backdrop-filter:blur(16px)}
+.navlinks a:not(.nav-cta){padding:9px 10px;border-radius:999px;transition:background .2s,color .2s,transform .2s}
+.navlinks a:not(.nav-cta):after{display:none}
+.navlinks a:not(.nav-cta):hover,.navlinks a:not(.nav-cta).active{background:rgba(185,126,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(218,170,255,.14)}
+.nav-cta{padding:11px 18px;white-space:nowrap;box-shadow:0 6px 25px rgba(190,105,255,.27)}
+.menu-btn{width:44px;height:42px;font-size:21px;border-radius:13px;background:linear-gradient(145deg,rgba(167,107,255,.22),rgba(241,122,203,.12));border-color:rgba(224,183,255,.32);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.hero{background-image:linear-gradient(90deg,rgba(8,5,13,.83),rgba(12,7,18,.48) 48%,rgba(9,5,13,.14)),linear-gradient(0deg,#0b0811 0%,rgba(11,8,17,.08) 36%,transparent 68%),url("lunarmystery-bg.webp");background-position:center;background-size:cover;background-repeat:no-repeat}
+.hero:before{opacity:.22}
+.moon-orb{display:none}
+@media(max-width:1050px){.nav{gap:14px}.navlinks{gap:4px;padding:6px}.navlinks a:not(.nav-cta){padding:8px 7px}}
+@media(max-width:800px){.nav{min-height:72px}.navlinks{top:78px;left:14px;right:14px;padding:15px;border-radius:18px;background:rgba(18,11,28,.97);border:1px solid rgba(221,185,255,.22);box-shadow:0 22px 50px rgba(0,0,0,.55)}.navlinks a:not(.nav-cta){padding:11px 13px;border-radius:12px}.nav-cta{margin-top:5px;text-align:center}.brand-mark{width:48px;height:48px}}
+@media(max-width:520px){.nav{min-height:66px}.brand{font-size:13px;letter-spacing:.1em}.brand-mark{width:44px;height:44px}}
