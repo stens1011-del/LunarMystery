@@ -609,3 +609,11 @@ header .menu-btn{display:none!important}
  body .hero .hero-lead{width:min(680px,100%)!important;max-width:680px!important}
  body .hero .hero-actions{display:flex!important;justify-content:center!important;width:100%!important}
 }
+
+
+/* Slightly raise the desktop hero content */
+@media (min-width:801px){
+ body .hero>.wrap>.hero-content{
+  transform:translateY(-34px)!important;
+ }
+}
