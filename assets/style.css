@@ -93,3 +93,72 @@ header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2)
  .nav-cta{font-size:14px;padding:11px 14px!important}
  .hero{background-size:auto 100%!important;background-position:center center!important}
 }
+
+
+/* Persistent light theme across every page */
+html[data-theme="light"] body,
+body.light{
+ color:#281a33!important;
+ background:linear-gradient(180deg,#fbf8ff 0%,#f0e7f8 100%)!important;
+}
+html[data-theme="light"] header,
+body.light header{
+ background:rgba(250,246,255,.96)!important;
+ border-bottom:1px solid rgba(104,67,133,.2)!important;
+}
+html[data-theme="light"] .navlinks,
+body.light .navlinks{color:#5d4a6b!important;background:rgba(255,255,255,.78)!important;border-color:rgba(104,67,133,.18)!important}
+html[data-theme="light"] .navlinks a:not(.nav-cta),
+body.light .navlinks a:not(.nav-cta){color:#493655!important;background:rgba(120,76,151,.055)!important}
+html[data-theme="light"] .navlinks a:not(.nav-cta):hover,
+html[data-theme="light"] .navlinks a:not(.nav-cta).active,
+body.light .navlinks a:not(.nav-cta):hover,
+body.light .navlinks a:not(.nav-cta).active{color:#281a33!important;background:rgba(167,107,255,.17)!important}
+html[data-theme="light"] .menu-btn,
+body.light .menu-btn{color:#392746!important;background:#fff!important;border-color:rgba(104,67,133,.22)!important}
+html[data-theme="light"] h1,
+html[data-theme="light"] h2,
+html[data-theme="light"] h3,
+body.light h1,body.light h2,body.light h3{color:#281a33}
+html[data-theme="light"] .section-intro,
+html[data-theme="light"] .feature p,
+html[data-theme="light"] .member p,
+html[data-theme="light"] .faction p,
+html[data-theme="light"] .download-card p,
+html[data-theme="light"] .vk-fallback,
+body.light .section-intro,body.light .feature p,body.light .member p,
+body.light .faction p,body.light .download-card p,body.light .vk-fallback{color:#655570!important}
+html[data-theme="light"] .panel,
+html[data-theme="light"] .feature,
+html[data-theme="light"] .member,
+html[data-theme="light"] .faction,
+body.light .panel,body.light .feature,body.light .member,body.light .faction{
+ background:linear-gradient(145deg,#fff,#f6effb)!important;
+ border-color:rgba(104,67,133,.18)!important;
+ box-shadow:0 12px 32px rgba(67,35,86,.07)!important;
+}
+html[data-theme="light"] .settings-panel,
+body.light .settings-panel{color:#281a33!important}
+html[data-theme="light"] .theme-switch button,
+body.light .theme-switch button{color:#392746!important;background:#fff!important;border-color:rgba(104,67,133,.22)!important}
+html[data-theme="light"] .theme-switch button.active,
+body.light .theme-switch button.active{background:rgba(167,107,255,.17)!important;border-color:#a76bff!important}
+html[data-theme="light"] footer,
+body.light footer{color:#655570!important;border-color:rgba(104,67,133,.18)!important}
+html[data-theme="light"] .social-link,
+body.light .social-link{color:#493655!important}
+
+/* Use the original PNG without blur filters or artificial overlays */
+.hero{
+ background-image:url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png")!important;
+ background-position:center center!important;
+ background-size:cover!important;
+ background-repeat:no-repeat!important;
+ filter:none!important;
+}
+.hero:before,.hero .stars{opacity:0!important}
+.hero-content{text-shadow:0 2px 14px rgba(0,0,0,.32)}
+@media(max-width:800px){
+ html[data-theme="light"] .navlinks,body.light .navlinks{background:rgba(250,246,255,.98)!important}
+ .hero{background-size:cover!important;background-position:center center!important}
+}
